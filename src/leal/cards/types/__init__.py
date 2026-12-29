@@ -9,6 +9,7 @@ if typing.TYPE_CHECKING:
     from .create_cards_request_card import CreateCardsRequestCard
     from .create_cards_request_card_apple_pass_style import CreateCardsRequestCardApplePassStyle
     from .create_cards_request_card_google_logo_style import CreateCardsRequestCardGoogleLogoStyle
+    from .create_cards_request_card_pass_language import CreateCardsRequestCardPassLanguage
     from .create_cards_request_card_qr_style import CreateCardsRequestCardQrStyle
     from .create_cards_response import CreateCardsResponse
     from .create_cards_response_google_wallet import CreateCardsResponseGoogleWallet
@@ -19,6 +20,7 @@ if typing.TYPE_CHECKING:
     from .update_cards_request_card import UpdateCardsRequestCard
     from .update_cards_request_card_apple_pass_style import UpdateCardsRequestCardApplePassStyle
     from .update_cards_request_card_google_logo_style import UpdateCardsRequestCardGoogleLogoStyle
+    from .update_cards_request_card_pass_language import UpdateCardsRequestCardPassLanguage
     from .update_cards_request_card_qr_style import UpdateCardsRequestCardQrStyle
     from .update_cards_response import UpdateCardsResponse
     from .update_cards_response_google_wallet import UpdateCardsResponseGoogleWallet
@@ -26,6 +28,7 @@ _dynamic_imports: typing.Dict[str, str] = {
     "CreateCardsRequestCard": ".create_cards_request_card",
     "CreateCardsRequestCardApplePassStyle": ".create_cards_request_card_apple_pass_style",
     "CreateCardsRequestCardGoogleLogoStyle": ".create_cards_request_card_google_logo_style",
+    "CreateCardsRequestCardPassLanguage": ".create_cards_request_card_pass_language",
     "CreateCardsRequestCardQrStyle": ".create_cards_request_card_qr_style",
     "CreateCardsResponse": ".create_cards_response",
     "CreateCardsResponseGoogleWallet": ".create_cards_response_google_wallet",
@@ -36,6 +39,7 @@ _dynamic_imports: typing.Dict[str, str] = {
     "UpdateCardsRequestCard": ".update_cards_request_card",
     "UpdateCardsRequestCardApplePassStyle": ".update_cards_request_card_apple_pass_style",
     "UpdateCardsRequestCardGoogleLogoStyle": ".update_cards_request_card_google_logo_style",
+    "UpdateCardsRequestCardPassLanguage": ".update_cards_request_card_pass_language",
     "UpdateCardsRequestCardQrStyle": ".update_cards_request_card_qr_style",
     "UpdateCardsResponse": ".update_cards_response",
     "UpdateCardsResponseGoogleWallet": ".update_cards_response_google_wallet",
@@ -67,6 +71,7 @@ __all__ = [
     "CreateCardsRequestCard",
     "CreateCardsRequestCardApplePassStyle",
     "CreateCardsRequestCardGoogleLogoStyle",
+    "CreateCardsRequestCardPassLanguage",
     "CreateCardsRequestCardQrStyle",
     "CreateCardsResponse",
     "CreateCardsResponseGoogleWallet",
@@ -77,6 +82,7 @@ __all__ = [
     "UpdateCardsRequestCard",
     "UpdateCardsRequestCardApplePassStyle",
     "UpdateCardsRequestCardGoogleLogoStyle",
+    "UpdateCardsRequestCardPassLanguage",
     "UpdateCardsRequestCardQrStyle",
     "UpdateCardsResponse",
     "UpdateCardsResponseGoogleWallet",

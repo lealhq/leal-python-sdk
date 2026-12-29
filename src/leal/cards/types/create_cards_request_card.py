@@ -6,6 +6,7 @@ import pydantic
 from ...core.pydantic_utilities import IS_PYDANTIC_V2, UniversalBaseModel
 from .create_cards_request_card_apple_pass_style import CreateCardsRequestCardApplePassStyle
 from .create_cards_request_card_google_logo_style import CreateCardsRequestCardGoogleLogoStyle
+from .create_cards_request_card_pass_language import CreateCardsRequestCardPassLanguage
 from .create_cards_request_card_qr_style import CreateCardsRequestCardQrStyle
 
 
@@ -53,6 +54,11 @@ class CreateCardsRequestCard(UniversalBaseModel):
     name: str = pydantic.Field()
     """
     Card name (e.g. 'Coffee Loyalty Card')
+    """
+
+    pass_language: typing.Optional[CreateCardsRequestCardPassLanguage] = pydantic.Field(default=None)
+    """
+    Language of the wording Leal puts on wallet passes. Send null for the default, English. Changing it refreshes installed passes without notifying customers
     """
 
     qr_style: typing.Optional[CreateCardsRequestCardQrStyle] = pydantic.Field(default=None)

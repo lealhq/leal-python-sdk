@@ -74,6 +74,11 @@ class ListCardsResponseItem(UniversalBaseModel):
     Card name (e.g. 'Coffee Loyalty Card')
     """
 
+    pass_language: str = pydantic.Field()
+    """
+    Language of the wording Leal puts on wallet passes ('Stamps', 'Next reward' and so on): 'en', 'de', 'es', 'fr', 'it', 'ja' or 'pt'. Null means English. Text you supply (header, fields, rewards) is never translated
+    """
+
     qr_style: str = pydantic.Field()
     """
     What the wallet pass QR holds: 'link' (the customer's invite link with the card code after the #, readable by the Leal scanner and by `search`) or 'code' (the bare card code). Cards created before referrals use 'code'

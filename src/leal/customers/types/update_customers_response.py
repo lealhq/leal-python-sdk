@@ -52,6 +52,11 @@ class UpdateCustomersResponse(UniversalBaseModel):
     Last name
     """
 
+    locked: bool = pydantic.Field()
+    """
+    True when this customer joined after the store's Free plan was full. Only the first name is returned until the store upgrades; stamping and redeeming work as normal
+    """
+
     metadata: typing.Dict[str, typing.Any] = pydantic.Field()
     """
     Free form per customer data
